@@ -1,0 +1,57 @@
+.toggleMode-button {
+  padding: 20px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  position: fixed;
+  right: 20px;
+  top: 20px;
+  border: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  background-color: rgb(40, 135, 219);
+  border-radius: 30px;
+  margin-bottom: 20px;
+  transition: background-color 0.3s, opacity 0.3s;
+  
+}
+
+h1 {
+  margin-bottom: 60px;
+}
+
+.toggleMode-button:hover {
+  background-color: rgb(62, 157, 239);
+}
+
+
+.toggleMode-button:active {
+  opacity: 0.6;
+}
+
+.modeSombreColor {
+  background-color: rgb(18, 18, 18);
+  color: rgb(230, 230, 230);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+.modeSombreColorButton {
+  background-color: rgb(60, 60, 60);
+  color: rgb(230, 230, 230);
+  transition: background-color 0.3s, opacity 0.3s;
+}
+
+.modeSombreColorButton:hover {
+  background-color: rgb(80, 80, 80);
+
+}
+
+.modeSombreColorButton:active {
+  background-color: rgb(40, 40, 40);
+}
+
